@@ -83,7 +83,6 @@ export default function Home() {
           >
             <div className="space-y-1 sm:space-y-2">
               <p className="font-paper4 text-xs sm:text-sm md:text-sm lg:text-base">대표 : 임수</p>
-              <p className="font-paper4 text-xs sm:text-sm md:text-sm lg:text-base">사업자 등록 번호 : 628-54-00913</p>
               <p className="font-paper4 text-xs sm:text-sm md:text-sm lg:text-base">주소 : 서울시 성동구 아차산로 68 AU 타워 1011</p>
               <p className="font-paper4 text-xs sm:text-sm md:text-sm lg:text-base">Copyright 2025 @hotdog All rights reserved</p>
             </div>
