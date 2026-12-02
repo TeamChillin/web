@@ -51,7 +51,7 @@ export function AppMdnotesSection() {
               <li key={feature} className="font-paper6 text-lg sm:text-2xl lg:text-3xl">· {feature}</li>
             ))}
           </ul>
-          <StoreLinkButton href={SITE_URL} icon="/images/mdnotes/icon.png" iconAlt="" label="웹사이트" />
+          <StoreLinkButton href={SITE_URL} label="사이트 바로가기" />
         </div>
       </motion.div>
     </section>
