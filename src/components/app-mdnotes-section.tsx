@@ -7,14 +7,14 @@ import { StoreLinkButton } from '@/components/store-buttons';
 const SITE_URL = 'https://mdnotes.veryveryhotdog.com';
 
 const FEATURES = [
-  '마크다운 그대로, 메모 앱 서식으로',
-  '/ 명령으로 손은 키보드 위에',
-  '검색·백링크·템플릿까지 메뉴 막대에서',
+  '메모앱을 마크다운 서식 그대로',
+  '검색, 백링크, 템플릿 다양한 기능을 모두',
+  '이 모든 게 무료',
 ];
 
 /**
  * S7 APP 04 — mdNotes. Mac 의 Apple 메모에 마크다운 단축키와 / 명령을 더하는 메뉴 막대 앱.
- * 스토어 앱이 아니라 소개 사이트로 보낸다.
+ * 다운로드가 아니라 소개 웹사이트로 보낸다.
  */
 export function AppMdnotesSection() {
   const prefersReducedMotion = useReducedMotion();
@@ -43,15 +43,15 @@ export function AppMdnotesSection() {
             <Image src="/images/mdnotes/icon.png" alt="" width={56} height={56} className="w-10 h-10 lg:w-14 lg:h-14 object-contain" />
             04 <span className="font-paper7">/ mdNotes</span>
           </p>
-          <h3 className="font-paper8 text-2xl sm:text-3xl md:text-4xl lg:text-5xl lg:leading-tight">
-            Apple 메모에 <br className="hidden lg:inline" />날개를.
+          <h3 className="font-paper8 whitespace-nowrap text-2xl sm:text-3xl md:text-4xl lg:text-4xl xl:text-5xl">
+            Apple 메모앱에 날개를.
           </h3>
           <ul className="flex flex-col gap-1 lg:gap-3">
             {FEATURES.map((feature) => (
               <li key={feature} className="font-paper6 text-lg sm:text-2xl lg:text-3xl">· {feature}</li>
             ))}
           </ul>
-          <StoreLinkButton href={SITE_URL} icon="/images/apple.png" iconAlt="mac" label="Mac 다운로드" />
+          <StoreLinkButton href={SITE_URL} icon="/images/mdnotes/icon.png" iconAlt="" label="웹사이트" />
         </div>
       </motion.div>
     </section>
