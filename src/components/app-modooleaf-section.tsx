@@ -3,6 +3,10 @@
 import { useRef, useState } from 'react';
 import Image from 'next/image';
 import { motion, useMotionValueEvent, useReducedMotion, useScroll, useTransform } from 'framer-motion';
+import { StoreButtons } from '@/components/store-buttons';
+
+const APP_STORE_URL = 'https://apps.apple.com/app/id6829677416';
+const PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=com.hotdog.modooleaf';
 
 const FEATURES = [
   '물·비료 준 날을 캘린더로 한눈에',
@@ -19,20 +23,15 @@ const Headline = () => (
 const SectionLabel = () => (
   <p className="flex items-center gap-3 lg:gap-4 font-holtwood tracking-wide text-xl sm:text-2xl lg:text-4xl">
     <Image src="/images/modooleaf/logo-clear.png" alt="" width={56} height={56} className="w-10 h-10 lg:w-14 lg:h-14 object-contain" />
-    03 <span className="font-paper7">/ 모두의식물</span>
+    03 <span className="font-paper7">/ 조이풀</span>
   </p>
 );
 
-const ComingSoonBadge = () => (
-  <span className="font-holtwood tracking-widest text-xs sm:text-sm lg:text-base border border-black/60 rounded-full px-4 py-1">
-    COMING SOON
-  </span>
-);
+const storeButtons = <StoreButtons appStoreUrl={APP_STORE_URL} playStoreUrl={PLAY_STORE_URL} />;
 
 /**
- * S6 APP 03 — 모두의식물 (COMING SOON). 섹션이 고정된 동안 잎이 작은 크기에서 자라나고,
- * 배경이 연한 초록으로 물들었다가 아웃트로 전에 다시 흰색으로 돌아간다.
- * 스토어 출시 전이라 스토어 버튼은 없다. 스크린샷이 생기면 HERE처럼 교체할 수 있다.
+ * S6 APP 03 — 조이풀. 섹션이 고정된 동안 잎이 작은 크기에서 자라나고,
+ * 배경이 연한 초록으로 물들었다가 다음 섹션 전에 다시 흰색으로 돌아간다.
  */
 export function AppModooleafSection() {
   const sectionRef = useRef<HTMLElement>(null);
@@ -55,14 +54,14 @@ export function AppModooleafSection() {
       <section id="app-modooleaf" className="relative w-full px-4 sm:px-6 lg:px-8 py-16">
         <div className="max-w-5xl mx-auto flex flex-col items-center gap-6 text-center">
           <SectionLabel />
-          <ComingSoonBadge />
-          <Image src="/images/modooleaf/logo-clear.png" alt="모두의식물 잎 로고" width={693} height={823} className="w-48 h-auto lg:w-80" />
+          <Image src="/images/modooleaf/logo-clear.png" alt="조이풀 잎 로고" width={693} height={823} className="w-48 h-auto lg:w-80" />
           <Headline />
           <ul className="flex flex-col gap-2">
             {FEATURES.map((feature) => (
               <li key={feature} className="font-paper6 text-lg sm:text-2xl lg:text-3xl">· {feature}</li>
             ))}
           </ul>
+          {storeButtons}
         </div>
       </section>
     );
@@ -78,7 +77,7 @@ export function AppModooleafSection() {
             <motion.div className="absolute inset-0" style={{ scale: leafScale, rotate: leafRotate }}>
               <Image
                 src="/images/modooleaf/logo-clear.png"
-                alt="모두의식물 잎 로고"
+                alt="조이풀 잎 로고"
                 fill
                 sizes="(min-width: 1024px) 40vw, 90vw"
                 className="object-contain"
@@ -90,7 +89,6 @@ export function AppModooleafSection() {
           <div className="contents lg:order-2 lg:flex lg:w-1/2 lg:flex-col lg:items-start lg:gap-6">
             <div className="order-1 flex flex-col items-center lg:items-start gap-3">
               <SectionLabel />
-              <ComingSoonBadge />
             </div>
             <div className="order-3 flex flex-col items-center lg:items-start text-center lg:text-left gap-3 lg:gap-6">
               <Headline />
@@ -104,6 +102,7 @@ export function AppModooleafSection() {
                   </li>
                 ))}
               </ul>
+              {storeButtons}
             </div>
           </div>
         </div>

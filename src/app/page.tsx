@@ -4,6 +4,7 @@ import { StudioBridge } from '@/components/studio-bridge';
 import { AppHereSection } from '@/components/app-here-section';
 import { AppButakhaeSection } from '@/components/app-butakhae-section';
 import { AppModooleafSection } from '@/components/app-modooleaf-section';
+import { AppMdnotesSection } from '@/components/app-mdnotes-section';
 import { OutroSection } from '@/components/outro-section';
 
 export default function Home() {
@@ -28,7 +29,7 @@ export default function Home() {
         {/* S2 슬로건 시퀀스 (핵심 연출) — pinned + scrub로 4줄이 차례대로 쌓임 */}
         <SloganSequence />
 
-        {/* S3 브릿지 — 스튜디오 소개 + 3개 앱 미니 목차 */}
+        {/* S3 브릿지 — 스튜디오 소개 + 앱 미니 목차 */}
         <StudioBridge />
 
         {/* S4 APP 01 — HERE */}
@@ -37,13 +38,16 @@ export default function Home() {
         {/* S5 APP 02 — 부탁해 (마카다미아 깨기 크로스페이드) */}
         <AppButakhaeSection />
 
-        {/* S6 APP 03 — 모두의식물 (COMING SOON, 잎이 자라는 연출) */}
+        {/* S6 APP 03 — 조이풀 (잎이 자라는 연출) */}
         <AppModooleafSection />
 
-        {/* S7 아웃트로 — SO FXXXKING HOT 재등장 */}
+        {/* S7 APP 04 — mdNotes (Mac 메뉴 막대 앱) */}
+        <AppMdnotesSection />
+
+        {/* S8 아웃트로 — SO FXXXKING HOT 재등장 */}
         <OutroSection />
 
-        {/* S8 Contact / 사업자 정보 / 약관 — 기존 구조·톤 그대로 유지 (오탈자만 수정) */}
+        {/* S9 Contact / 사업자 정보 / 약관 — 기존 구조·톤 그대로 유지 (오탈자만 수정) */}
         <footer
           className="w-full max-w-5xl px-4 my-8 relative drop-shadow-lg"
           /*
