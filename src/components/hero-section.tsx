@@ -5,7 +5,7 @@ import { motion, useReducedMotion } from 'framer-motion';
 
 /**
  * S1 히어로 — 핫도그 로고 + `@HOTDOG`만 있는 미니멀한 첫 화면.
- * 로드 시 로고가 캐주얼하게 "툭" 튀어나오고, 하단 스크롤 유도 화살표가 계속 흔들린다.
+ * 로드 시 로고가 캐주얼하게 "툭" 튀어나온다.
  * 기존 헤더의 슬로건 4줄은 S2(슬로건 시퀀스)로 이동했으므로 여기서는 제거.
  */
 export function HeroSection() {
@@ -23,26 +23,13 @@ export function HeroSection() {
       </motion.div>
 
       <motion.h1
-        className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl 2xl:text-[110px] tracking-tighter font-holtwood"
+        className="text-[clamp(44px,12vw,150px)] leading-none tracking-tighter font-holtwood"
         initial={prefersReducedMotion ? false : { y: 20, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.5, ease: 'easeOut', delay: prefersReducedMotion ? 0 : 0.2 }}
       >
         @HOTDOG
       </motion.h1>
-
-      <p className="mt-4 sm:mt-6 font-paper5 text-sm sm:text-base lg:text-lg text-gray-600">
-        Scroll. It&apos;s hot down there.
-      </p>
-
-      <motion.div
-        className="mt-10 sm:mt-14 text-2xl"
-        animate={prefersReducedMotion ? undefined : { y: [0, 8, 0] }}
-        transition={{ duration: 1.4, ease: 'easeInOut', repeat: Infinity }}
-        aria-hidden="true"
-      >
-        ↓
-      </motion.div>
     </section>
   );
 }

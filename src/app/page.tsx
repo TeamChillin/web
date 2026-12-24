@@ -1,6 +1,5 @@
 import { HeroSection } from '@/components/hero-section';
 import { SloganSequence } from '@/components/slogan-sequence';
-import { StudioBridge } from '@/components/studio-bridge';
 import { AppHereSection } from '@/components/app-here-section';
 import { AppButakhaeSection } from '@/components/app-butakhae-section';
 import { AppModooleafSection } from '@/components/app-modooleaf-section';
@@ -22,29 +21,26 @@ export default function Home() {
         w-full: 전체 너비 사용
       */
     >
-      <div className="relative z-[10] w-full max-w-screen-2xl flex flex-col items-center">
-        {/* S1 히어로 — 로고 + @HOTDOG, 스크롤 유도 */}
+      <div className="relative z-[10] w-full flex flex-col items-center">
+        {/* S1 히어로 — 로고 + @HOTDOG */}
         <HeroSection />
 
         {/* S2 슬로건 시퀀스 (핵심 연출) — pinned + scrub로 4줄이 차례대로 쌓임 */}
         <SloganSequence />
 
-        {/* S3 브릿지 — 스튜디오 소개 + 앱 미니 목차 */}
-        <StudioBridge />
-
         {/* S4 APP 01 — HERE */}
         <AppHereSection />
 
-        {/* S5 APP 02 — 부탁해 (마카다미아 깨기 크로스페이드) */}
+        {/* S5 APP 02 — 부탁해 (마카다미아가 깨지고 도넛이 쏟아짐) */}
         <AppButakhaeSection />
 
-        {/* S6 APP 03 — 조이풀 (잎이 자라는 연출) */}
+        {/* S6 APP 03 — 조이풀 (몬스테라 새잎이 펴지는 영상) */}
         <AppModooleafSection />
 
-        {/* S7 APP 04 — mdNotes (Mac 메뉴 막대 앱) */}
+        {/* S7 APP 04 — mdNotes (마크다운이 서식으로 바뀜) */}
         <AppMdnotesSection />
 
-        {/* S8 아웃트로 — SO FXXXKING HOT 재등장 */}
+        {/* S8 아웃트로 — SO FXXXKIN’ HOT 재등장 */}
         <OutroSection />
 
         {/* S9 Contact / 사업자 정보 / 약관 — 기존 구조·톤 그대로 유지 (오탈자만 수정) */}
@@ -89,7 +85,6 @@ export default function Home() {
             <div className="text-left lg:text-right">
               <h2 className="text-2xl sm:text-3xl md:text-3xl lg:text-4xl font-holtwood mb-1 sm:mb-2">Contact</h2>
               <p className="font-paper4 text-xs sm:text-sm md:text-sm lg:text-base">info@veryveryhotdog.com</p>
-              <p className="font-paper4 text-xs sm:text-sm md:text-sm lg:text-base">82+10-8925-4613</p>
               <a
                 href="https://www.linkedin.com/in/veryveryhotdog"
                 target="_blank"
