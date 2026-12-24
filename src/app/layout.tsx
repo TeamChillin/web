@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { AnimatedDonut } from '@/components/animated-donut';
 import { DonutOpacityProvider } from '@/components/donut-opacity-context';
 import "./globals.css";
+import "./scenes.css";
 
 export const metadata: Metadata = {
   title: "veryveryHotdog",

@@ -16,7 +16,7 @@ const LINE_CLASS = 'font-holtwood tracking-tight text-4xl sm:text-5xl md:text-6x
 
 /**
  * S2 슬로건 시퀀스 (핵심 연출) — 화면이 고정(pinned)된 채로 스크롤을 내리면
- * `SO FRESH` → `SO DANGEROUS` → `SO HIGH` → `SO FXXXKING HOT`이 차례대로 나타나 쌓인다.
+ * `SO FRESH` → `SO DANGEROUS` → `SO HIGH` → `SO FXXXKIN’ HOT`이 차례대로 나타나 쌓인다.
  * 역스크롤 시 정확히 되감기도록 모두 scrollYProgress에 연동(scrub)한다.
  */
 export function SloganSequence() {
@@ -25,8 +25,8 @@ export function SloganSequence() {
   const isMobile = useIsMobile();
   const donutOpacity = useDonutOpacity();
 
-  // S0: 이 섹션이 뷰포트에 30% 이상 들어오면 도넛을 흐리게(0.12), 벗어나면 원상복구(1).
-  const inView = useInView(sectionRef, { amount: 0.3 });
+  // S0: 이 섹션이 뷰포트 가운데까지 들어오면 도넛을 흐리게(0.12), 벗어나면 원상복구(1).
+  const inView = useInView(sectionRef, { margin: '-30% 0px' });
   useEffect(() => {
     donutOpacity.set(inView ? 0.12 : 1);
   }, [inView, donutOpacity]);
@@ -51,7 +51,7 @@ export function SloganSequence() {
         <p className={LINE_CLASS}>SO FRESH</p>
         <p className={LINE_CLASS}>SO DANGEROUS</p>
         <p className={LINE_CLASS}>SO HIGH</p>
-        <p className="font-holtwood tracking-tight text-5xl sm:text-6xl text-brand">SO<br />FXXXKING<br />HOT</p>
+        <p className="font-holtwood tracking-tight text-5xl sm:text-6xl text-brand">SO<br />FXXXKIN’<br />HOT</p>
       </section>
     );
   }
@@ -82,7 +82,7 @@ export function SloganSequence() {
             >
               XXX
             </motion.span>
-            KING
+            KIN’
           </span>
           <span>HOT</span>
         </motion.div>
